@@ -1,5 +1,7 @@
 package Presentacion;
 
-public class PnlCategoria {
+import javax.swing.JPanel;
 
+public class PnlCategoria extends JPanel {
+	private static final long serialVersionUID = 1L;
 }
